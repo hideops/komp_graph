@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/hideops/Downloads/lab4 4/build/cmake_install.cmake",
+		"/Users/hideops/Downloads/lab4 4/build/_deps/glfw-build/cmake_install.cmake",
+		"/Users/hideops/Downloads/lab4 4/build/_deps/glfw-build/src/cmake_install.cmake",
+		"/Users/hideops/Downloads/lab4 4/build/_deps/vk-bootstrap-build/cmake_install.cmake",
+		"/Users/hideops/Downloads/lab4 4/build/_deps/vulkanmemoryallocator-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

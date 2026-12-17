@@ -1,0 +1,14 @@
+# Target labels
+ stb-populate
+# Source files and their labels
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/CMakeFiles/stb-populate
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/CMakeFiles/stb-populate.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/CMakeFiles/stb-populate-complete.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-build.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-configure.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-download.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-install.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-mkdir.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-patch.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-test.rule
+/Users/hideops/Downloads/lab4 4/build/_deps/stb-subbuild/stb-populate-prefix/src/stb-populate-stamp/stb-populate-update.rule

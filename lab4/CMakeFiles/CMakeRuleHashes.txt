@@ -1,0 +1,9 @@
+# Hashes of file build rules.
+d5c8713e3c47a095cb368e99823f55bf /Users/hideops/Downloads/lab4 4/shaders/light_gizmo.frag.spv
+d6a20f8f5b220d2b03beb48043352665 /Users/hideops/Downloads/lab4 4/shaders/light_gizmo.vert.spv
+f606e1de1bdc9728784fc0b070656064 /Users/hideops/Downloads/lab4 4/shaders/octahedron.frag.spv
+03c499f846075d0fdae3b17a421367b2 /Users/hideops/Downloads/lab4 4/shaders/octahedron.vert.spv
+d0ceacb83a12dc3c4786d71a0a5e9bcb /Users/hideops/Downloads/lab4 4/shaders/shadow.vert.spv
+3cf70c205fd193142881d2a2824220c4 CMakeFiles/shaders
+8b3f04edf62086628535e73e7b5860f1 _deps/glfw-build/CMakeFiles/uninstall
+9b71e69155277427449ec869f7f7a349 _deps/glfw-build/src/CMakeFiles/update_mappings

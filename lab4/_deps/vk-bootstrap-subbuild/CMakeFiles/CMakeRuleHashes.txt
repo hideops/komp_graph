@@ -1,0 +1,11 @@
+# Hashes of file build rules.
+8d4bfb2db9055d40fa42c95b4e8345c9 CMakeFiles/vk-bootstrap-populate
+dd3e545a320a6805b39aafaeaf50c081 CMakeFiles/vk-bootstrap-populate-complete
+435786e725375f2904cc3976715684a0 vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build
+c86831fce5966d058b1e942504c1e42d vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure
+5ba1df949923abec67f05b13abf5eb8f vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-download
+35dc6255f31599e6a0bd5f62e1e9de3f vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install
+8494b128da60066ef1ac575cbb239852 vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-mkdir
+6c64b159132b85d1b6bc0e194e3180a0 vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch
+1bfa1f6295ecabaf34bcae39d593cb56 vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test
+bfa16c0fc5527d952597ad91c86adeda vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update
